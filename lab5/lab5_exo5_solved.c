@@ -1,31 +1,41 @@
 #include <stdio.h>
 
 int prime1(){
-	int n;
-	printf("enter a nbr: ");
+	int n, prime;
+	printf("Enter a number: ");
 	scanf("%d", &n);
-	for(int i=2;i<=n/2; i++){
+	prime=1;
+	for (int i=2;i<=n/2; i++){
 		if(n%i==0){
-			printf("%d is not prime", n);
+			prime=0;
 			break;
 		}
 	}
-	printf("%d is prime", n);
+	if(prime==1){
+		printf("%d is prime", n);
+	}else{
+		printf("%d is not prime", n);
+	}
 }
 
 int prime2(){
-	int n;
-	printf("enter a nbr: ");
+	int n, prime;
+	printf("Enter a number: ");
 	scanf("%d", &n);
+	prime=1;
 	int i=2;
-	while(i<n/2){
+	while(i<=n/2){
 		if(n%i==0){
-			printf("%d is not prime", n);
-			break;	
+			prime=0;
+			break;
 		}
 		i++;
 	}
-	printf("%d is prime", n);
+	if(prime==1){
+		printf("%d is prime", n);
+	}else{
+		printf("%d is not prime", n);
+	}
 }
 
 int prime3(){
